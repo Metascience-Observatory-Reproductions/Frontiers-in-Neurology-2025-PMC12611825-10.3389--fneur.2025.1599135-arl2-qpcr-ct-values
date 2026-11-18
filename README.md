@@ -11,6 +11,10 @@
 
 Hanlin Yu, Zhen Wang, Shuya Cai, Yingle Zhang, Xiangzhe Liu. "Exploring common circulating diagnostic biomarkers for sleep disorders and stroke based on machine learning." *Frontiers in Neurology* 2025, volume 16. DOI: [10.3389/fneur.2025.1599135](https://doi.org/10.3389/fneur.2025.1599135). Europe PMC: [PMC12611825](https://europepmc.org/article/PMC/PMC12611825).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 `Table_4.xlsx` (the supplementary spreadsheet; copy in `sources/`, not committed) has `Sheet1`, 72 rows in four groups of 18 (Control, SD, Stroke, SD+Stroke) with the columns `Target Gene Ct`, `GAPDH Ct`, `△Ct`, `Mean ΔCt`, `△△Ct`, `2^-△△Ct`, and `Sheet2`, "Summary_Stats（± SD）". Both are transcribed in the two CSV files listed under Files.
@@ -171,7 +175,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding statement). "The author(s) declare that financial support was received for the research and/or publication of this article. This research project was supported by grants 242102311277, “Exploring the Effective Components and Mechanisms of the Jianpi Bushen Huoxue Recipe for the Treatment of Ischemic Stroke Based on the PI3K/Akt/HIF-1α Signaling Pathway”; 2024ZXZX1017, “Exploring the key substances and mechanisms of action of the Jianpi Bushen Huoxue prescription in the treatment of ischemic stroke based on liquid chromatography-mass spectrometry and transcriptome sequencing”; and Henan Province Traditional Chinese Medicine Inheritance and Innovation Talent Project (Zhongjing Project), Leading Talent in Traditional Chinese Medicine [Yuwei Zhongyi Letter (2021) No. 8]."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
